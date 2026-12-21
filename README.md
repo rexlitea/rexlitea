@@ -1,14 +1,27 @@
 ### `rexlitea`
 
-Independent security researcher focused on **EVM smart contracts**, **cryptographic & wallet clients**, and **application/SDK security**.
+Independent security researcher focused on **EVM smart contracts**, **cryptographic & wallet clients**, and **application / SDK security**.
 
 ---
 
 #### Focus Areas
 
 - **Smart Contracts & DeFi (EVM / Solidity):** governance & voting-escrow accounting, UUPS/proxy upgrade safety, access control, vault/lending rounding & invariant testing.
-- **Cryptography & Client Security:** elliptic curve validation edge cases, desktop/mobile wallet hardening, transport & embedded web-view isolation.
-- **Application & SDK Security:** authentication flows (WebAuthn/FIDO2, OAuth, JWT), API authorization & DoS boundaries, static source auditing across `Solidity`, `TypeScript`, `Go`, `Python`, and `C#`.
+- **Cryptography & Client Security:** elliptic curve validation edge cases, desktop/mobile wallet hardening, local storage hygiene, and embedded WebView/proxy isolation.
+- **Application & SDK Security:** authentication flows (WebAuthn/FIDO2, OAuth, JWT), CLI/agent tool-server trust boundaries, API authorization & DoS boundaries, static source auditing across `Rust`, `Solidity`, `TypeScript`, `Go`, `Python`, and `C#`.
+
+---
+
+#### Bug Bounty Track Record *(Anonymized — Embargo Compliant)*
+
+| Status | Target Category *(Redacted)* | Vulnerability Class | Outcome |
+| :--- | :--- | :--- | :--- |
+| **Accepted & Rewarded** | Self-Hosted Hardware Wallet Companion App | Mobile local export storage hygiene & cleanup gap | Low — Paid *(details embargoed pending patch)* |
+| **Confirmed (Duplicate)** | Self-Hosted Hardware Wallet Companion App | Embedded WebView proxy/routing isolation bypass | Confirmed valid — already known at submission |
+| **Confirmed (Duplicate)** | Self-Hosted Multi-Chain Wallet Backend | Server-side WebAuthn challenge verification flaw | Confirmed valid — already known at submission |
+| **Under Triage** | Exchange CLI/MCP, DAO Infra & Web APIs *(4 active)* | Tool-server boundaries, API authz & state integrity | Private disclosures under vendor review |
+
+*Vendor names, affected versions, and technical details are intentionally omitted for all active or unpatched disclosures.*
 
 ---
 
