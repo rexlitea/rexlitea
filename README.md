@@ -1,37 +1,32 @@
-### `rexlitea` — Independent Security Researcher
+### `rexlitea`
 
-Focused on **Web3 / Smart Contract Security** and **Application & SDK Security** through invariant-driven static analysis and coordinated vulnerability disclosure.
-
----
-
-#### Research Focus
-
-| Domain | Core Areas |
-| :--- | :--- |
-| **Web3 & Smart Contracts** | EVM / Solidity auditing, DeFi accounting & vault invariants, access control, reentrancy, oracle & liquidation safety, Foundry fuzzing & invariant testing |
-| **Application & SDK Security** | Static source-code review (`Go`, `TypeScript`, `Python`), archive & symlink confinement, URL/path-segment parsing, authentication & token verification, HTTP/WebSocket transport invariants |
+Independent security researcher focused on **EVM smart contracts**, **cryptographic & wallet clients**, and **application/SDK security**.
 
 ---
 
-#### Audit Methodology
+#### Focus Areas
 
-1. **Scope & Invariant Mapping** — Strictly verify published `SECURITY.md` boundaries, safe harbor terms, and core security invariants before any review.
-2. **Source-First Analysis** — Trace trust boundaries, cross-language parity gaps, and state-transition invariants directly in source code.
-3. **Skeptic Verification** — Validate preconditions and realistic impact honestly; filter out noise and non-security issues.
-4. **Minimal Non-Destructive Proof & Patching** — Reproduce locally (local forks / isolated unit tests) and deliver clear, actionable remediation guidance.
+- **Smart Contracts & DeFi (EVM / Solidity):** governance & voting-escrow accounting, UUPS/proxy upgrade safety, access control, vault/lending rounding & invariant testing.
+- **Cryptography & Client Security:** elliptic curve validation edge cases, desktop/mobile wallet hardening, transport & embedded web-view isolation.
+- **Application & SDK Security:** authentication flows (WebAuthn/FIDO2, OAuth, JWT), API authorization & DoS boundaries, static source auditing across `Solidity`, `TypeScript`, `Go`, `Python`, and `C#`.
 
 ---
 
-#### Core Stack & Tooling
+#### Public Notes & Checklists
 
-![Solidity](https://img.shields.io/badge/Solidity-161B22?style=flat-square&logo=solidity&logoColor=white)
-![EVM / Foundry](https://img.shields.io/badge/EVM%20%2F%20Foundry-161B22?style=flat-square&logo=ethereum&logoColor=627EEA)
-![Go](https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
+- [`web3-audit-invariants`](https://github.com/rexlitea/web3-audit-invariants) — Practical invariant checklists for EVM audits (UUPS upgrades, governance & ve-escrow, DeFi vaults/lending).
+- [`appsec-research-notes`](https://github.com/rexlitea/appsec-research-notes) — Field notes on authentication lifecycles, client/wallet hardening, and API/SDK trust boundaries.
+
+---
+
+#### Methodology
+
+1. **Policy-First Scope Review** — Verify live `SECURITY.md` boundaries, exclusions, and safe harbor terms before starting any review.
+2. **Offline Source-First Analysis** — Audit production source code, dependencies, and test suites locally; never probe live production systems or mainnet state without authorization.
+3. **Minimal, Reproducible Proofs** — Validate preconditions and realistic impact with local forks or offline unit tests; filter out low-signal noise before reporting.
 
 ---
 
 #### Coordinated Disclosure
 
-All security research is conducted strictly within authorized bug bounty scopes and safe harbor policies, reported privately through official channels (GitHub Private Vulnerability Reporting / designated security contacts).
+All vulnerabilities are reported privately via official channels (GitHub Private Vulnerability Reporting or designated `SECURITY.md` contacts). Unpatched or embargoed research is never published here.
